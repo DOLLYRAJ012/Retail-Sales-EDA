@@ -4,6 +4,12 @@ An Exploratory Data Analysis (EDA) project on B2B retail sales data using Python
 
 The project focuses on analyzing sales transactions, identifying sales trends, understanding customer purchasing behaviour, and generating meaningful business insights through data analysis and visualization.
 
+## 🚀 Live Dashboard
+
+Explore the live Retail Sales Analytics Dashboard here:
+
+👉 **[Click Here to View Live Dashboard](https://retail-sales-eda.streamlit.app/)**
+
 ---
 
 ## 📌 Project Overview
